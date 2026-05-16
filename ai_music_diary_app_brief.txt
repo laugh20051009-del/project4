@@ -1,0 +1,151 @@
+AI 자동 노래 추천 일기 앱 제작 기획서
+
+[프로젝트 개요]
+
+프로젝트명 (가칭)
+- MoodTune
+- DayBeat
+- Echo Diary
+- Re:Play
+- Soundlog
+
+프로젝트 소개
+사용자가 하루 동안 있었던 일을 짧은 일기 형식으로 작성하면,
+AI가 감정과 분위기를 분석하여 어울리는 음악을 자동 추천해주는 모바일 기반 일기 기록 앱.
+
+추천된 음악은 주로 유튜브 영상 기반으로 제공되며,
+사용자는 음악과 함께 하루의 감정을 보관할 수 있다.
+
+단순한 일기 앱이 아니라
+“오늘의 감정에 어울리는 BGM을 자동으로 큐레이션해주는 감성 기록 플랫폼”을 목표로 한다.
+
+
+[핵심 컨셉]
+
+한 줄 정의
+“오늘 하루를 적으면, AI가 당신의 하루에 어울리는 음악을 들려준다.”
+
+핵심 경험
+- 사용자는 하루에 대한 짧은 에피소드 작성
+- AI가 감정/분위기/키워드 분석
+- 분위기에 맞는 유튜브 음악 자동 추천
+- 음악과 함께 하루 기록 저장
+- 시간이 지나면 음악과 함께 추억 회상 가능
+
+
+[타겟 사용자]
+
+메인 타겟
+- 10~20대 감성 콘텐츠 소비층
+- 음악을 자주 듣는 사용자
+- 플레이리스트 문화에 익숙한 사용자
+- 감정 기록 및 SNS 감성 콘텐츠를 좋아하는 사용자
+
+서브 타겟
+- 공부/작업 시 음악을 자주 듣는 사용자
+- 감정 기반 추천 서비스를 선호하는 사용자
+- 음악 취향 데이터를 기록하고 싶은 사용자
+
+
+[핵심 기능]
+
+1. 일기 작성 기능
+- 자유로운 텍스트 입력
+- 날짜 자동 저장
+- 감정 태그 선택
+- 사진 첨부 가능
+
+2. AI 감정 분석 기능
+- 감정 분석
+- 분위기 분석
+- 키워드 추출
+- 자동 태그 생성
+
+3. 유튜브 음악 추천 기능
+- YouTube API 기반 추천
+- 감정 키워드 기반 검색
+- 분위기별 플레이리스트 추천
+
+4. 감정 기록 캘린더
+- 날짜별 감정 표시
+- 음악 기록 저장
+- 감정 컬러 시스템
+
+5. 개인 플레이리스트 아카이브
+- 추천 음악 자동 저장
+- 감정 통계 제공
+- 월별 플레이리스트 제공
+
+
+[디자인 방향]
+
+전체 컨셉
+감성적이고 미니멀한 UI
+
+키워드
+- 새벽 감성
+- 몽환적
+- 음악 플레이어 느낌
+- 미니멀
+- 다크모드 중심
+- 부드러운 애니메이션
+
+
+[기술 스택 제안]
+
+프론트엔드
+- Next.js
+- React
+- Tailwind CSS
+- Framer Motion
+
+백엔드
+- Firebase 또는 Supabase
+
+AI
+- OpenAI API
+
+음악 데이터
+- YouTube Data API
+
+
+[Codex용 개발 요청]
+
+Create a modern mobile-first AI diary web app that recommends YouTube music based on the user's daily journal.
+
+Design style:
+- Apple Music inspired
+- dark mode UI
+- soft blur effects
+- smooth animations
+- emotional typography
+- atmospheric gradients
+
+Main features:
+1. Daily diary input
+2. AI emotion analysis
+3. Mood keyword extraction
+4. YouTube music recommendation
+5. Calendar archive
+6. Personal music history
+
+Tech stack:
+- Next.js
+- Tailwind CSS
+- Framer Motion
+- Firebase or Supabase
+- OpenAI API
+- YouTube Data API
+
+The interface should feel like a mix of Spotify, Apple Music, and a cinematic mood journal.
+
+
+[AI 이미지 생성 프롬프트]
+
+minimal emotional night city background, cinematic atmosphere, dreamy lighting, soft purple and blue gradient, rainy mood, blurred neon lights, modern music app aesthetic, Apple-inspired UI mood, ultra clean composition, premium digital art
+
+
+[최종 목표]
+
+단순한 일기 앱이 아니라,
+‘오늘의 감정을 음악으로 기억하게 만드는 감성 아카이브 서비스’를 만드는 것이 목표.

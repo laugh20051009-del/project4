@@ -1,0 +1,21 @@
+MoodTune 실행 방법
+==================
+
+1. open-moodtune.cmd 를 더블클릭하세요.
+2. 검은 서버 창이 열리면 닫지 마세요.
+3. 브라우저에서 http://localhost:4174 가 열립니다.
+
+안 될 때
+--------
+
+start-moodtune.cmd 를 더블클릭하세요.
+창에 보이는 오류 메시지를 Codex에게 보내주세요.
+
+npm start 는 이 PC에서 사용할 수 없습니다.
+이 환경에는 npm이 없고 node만 있으므로, 터미널에서는 아래 명령을 사용하세요.
+
+cd C:\Users\user\Desktop\project4
+node server.js
+
+정상 메시지:
+MoodTune is running at http://localhost:4174

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoodTune | AI Music Diary</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-label="MoodTune overview">
+        <img class="hero-bg" src="assets/night-city-mood.png" alt="Rainy neon city at night" />
+        <div class="hero-scrim"></div>
+
+        <nav class="topbar" aria-label="Primary">
+          <a class="brand" href="#write" aria-label="MoodTune home">
+            <span class="brand-mark">M</span>
+            <span>MoodTune</span>
+          </a>
+          <div class="nav-actions">
+            <a class="help-link" href="help.html">Guide</a>
+            <button class="icon-button" type="button" aria-label="Search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+            </button>
+            <button class="avatar-button" type="button" aria-label="Profile">Y</button>
+          </div>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">AI diary playlist</p>
+          <h1>MoodTune</h1>
+          <p class="hero-copy">Write the scene of your day. MoodTune reads the emotion, extracts keywords, and finds real YouTube music for the moment.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#write">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-7-7h14"/></svg>
+              Write today
+            </a>
+            <a class="secondary-action" href="#archive">Open archive</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="now-playing" aria-label="Today mood player">
+        <div class="track-art"><span></span></div>
+        <div class="track-meta">
+          <p>Tonight's match</p>
+          <h2 id="matchTitle">Rainy Neon Drive</h2>
+          <div class="progress" aria-hidden="true"><span></span></div>
+        </div>
+        <a class="play-button" id="topPlayButton" href="https://www.youtube.com/results?search_query=rainy+neon+lofi" target="_blank" rel="noreferrer" aria-label="Open top recommendation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7-11-7Z"/></svg>
+        </a>
+      </section>
+
+      <section class="workspace-grid">
+        <article class="panel diary-panel" id="write">
+          <div class="section-heading">
+            <p class="eyebrow">Daily diary</p>
+            <h2>Today's scene</h2>
+          </div>
+          <label class="mood-label" for="diaryText">Diary input</label>
+          <textarea id="diaryText" rows="8">It rained on my way home. The lights were melting across the window, and I felt lonely but strangely calm. Tonight I want a quiet song that lets me breathe.</textarea>
+
+          <div class="quick-moods" aria-label="Mood tags">
+            <button type="button" data-template="calm">Calm</button>
+            <button type="button" data-template="lonely">Lonely</button>
+            <button type="button" data-template="bright">Bright</button>
+            <button type="button" data-template="focus">Focus</button>
+          </div>
+
+          <button class="analyze-button" id="analyzeButton" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 11-14h-8l1-6Z"/></svg>
+            Analyze with AI
+          </button>
+          <p class="api-status" id="apiStatus">Ready. Add API keys to use real OpenAI and YouTube results.</p>
+        </article>
+
+        <aside class="panel analysis-panel" aria-label="AI emotion analysis">
+          <div class="section-heading">
+            <p class="eyebrow">AI analysis</p>
+            <h2 id="moodName">Quiet night</h2>
+          </div>
+          <div class="emotion-orb" id="emotionOrb" aria-hidden="true"></div>
+          <div class="score-list">
+            <div><span>Calm</span><strong id="calmScore">82%</strong></div>
+            <div><span>Melancholy</span><strong id="melancholyScore">68%</strong></div>
+            <div><span>Energy</span><strong id="energyScore">24%</strong></div>
+          </div>
+          <div class="keyword-cloud" id="keywordCloud" aria-label="Mood keywords"></div>
+        </aside>
+      </section>
+
+      <section class="recommendation-section" aria-label="Music recommendations">
+        <div class="section-heading">
+          <p class="eyebrow">YouTube recommendations</p>
+          <h2>Music matched to today's emotion</h2>
+        </div>
+        <div class="recommendation-grid" id="recommendationGrid"></div>
+      </section>
+
+      <section class="archive-grid" id="archive">
+        <article class="panel calendar-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Calendar archive</p>
+            <h2>May mood calendar</h2>
+          </div>
+          <div class="calendar" aria-label="Mood calendar">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+            <button type="button" class="dim" data-date="2026-04-27">27</button><button type="button" class="dim" data-date="2026-04-28">28</button><button type="button" class="dim" data-date="2026-04-29">29</button><button type="button" class="dim" data-date="2026-04-30">30</button>
+            <button type="button" class="calm" data-date="2026-05-01">1</button><button type="button" class="bright" data-date="2026-05-02">2</button><button type="button" class="focus" data-date="2026-05-03">3</button>
+            <button type="button" class="calm" data-date="2026-05-04">4</button><button type="button" class="low" data-date="2026-05-05">5</button><button type="button" class="calm" data-date="2026-05-06">6</button><button type="button" class="bright" data-date="2026-05-07">7</button><button type="button" class="focus" data-date="2026-05-08">8</button><button type="button" class="low" data-date="2026-05-09">9</button><button type="button" class="bright" data-date="2026-05-10">10</button>
+            <button type="button" class="calm" data-date="2026-05-11">11</button><button type="button" class="focus" data-date="2026-05-12">12</button><button type="button" class="low" data-date="2026-05-13">13</button><button type="button" class="calm" data-date="2026-05-14">14</button><button type="button" class="today" data-date="2026-05-15">15</button><button type="button" data-date="2026-05-16">16</button><button type="button" data-date="2026-05-17">17</button>
+          </div>
+        </article>
+
+        <article class="panel history-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Personal history</p>
+            <h2>Liked songs</h2>
+          </div>
+          <div class="history-list" id="historyList"></div>
+        </article>
+      </section>
+
+      <section class="panel day-detail" id="dayDetail" aria-live="polite">
+        <div class="section-heading">
+          <p class="eyebrow">Diary archive</p>
+          <h2 id="detailTitle">Select a date</h2>
+        </div>
+        <p class="detail-diary" id="detailDiary">Calendar dates will show the diary and songs you liked from that day.</p>
+        <div class="detail-song-list" id="detailSongs"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
